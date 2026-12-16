@@ -1,4 +1,5 @@
 mod days;
+mod bench;
 mod printing;
 
 fn main() {
@@ -6,6 +7,12 @@ fn main() {
 
     if args.is_empty() {
         printing::print_all();
+    } else if args[0] == "bench" {
+        if args.len() == 1 {
+            bench::bench_all();
+        } else {
+            bench::bench(&args[1..]);
+        }
     } else {
         printing::print_answers(&args);
     }
