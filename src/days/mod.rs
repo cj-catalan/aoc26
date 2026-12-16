@@ -5,6 +5,7 @@ mod fourth;
 mod fifth;
 mod sixth;
 mod seventh;
+mod eighth;
 
 pub use first::First;
 pub use second::Second;
@@ -13,3 +14,4 @@ pub use fourth::Fourth;
 pub use fifth::Fifth;
 pub use sixth::Sixth;
 pub use seventh::Seventh;
+pub use eighth::Eighth;
